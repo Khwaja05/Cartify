@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <!-- Cartify Apparel Tag & C-Monogram Favicon -->
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M 9.5 2 L 22.5 2 L 27 6.5 L 27 27.5 C 27 29.2 25.7 30.5 24 30.5 L 8 30.5 C 6.3 30.5 5 29.2 5 27.5 L 5 6.5 L 9.5 2 Z M 16 4.75 C 16.97 4.75 17.75 5.53 17.75 6.5 C 17.75 7.47 16.97 8.25 16 8.25 C 15.03 8.25 14.25 7.47 14.25 6.5 C 14.25 5.53 15.03 4.75 16 4.75 Z"
+    fill="#1F3BFF"
+  />
+  <path
+    d="M 21 13.5 C 19.5 11.5 17.5 10.5 15.5 10.5 C 11.9 10.5 9 13.6 9 17.5 C 9 21.4 11.9 24.5 15.5 24.5 C 17.5 24.5 19.5 23.5 21 21.5"
+    fill="none"
+    stroke="#FBF8F2"
+    stroke-width="2.75"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
