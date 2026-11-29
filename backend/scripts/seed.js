@@ -164,10 +164,12 @@ async function seed() {
 
         await connectDB();
 
-        const existingAdmin = await userModel.findOne({ email: adminEmail });
+        const existingAdmin = await userModel.findOne({
+            $or: [{ email: adminEmail }, { username: adminUsername }]
+        });
 
         if (existingAdmin) {
-            console.log("Admin user already exists, skipping:", adminEmail);
+            console.log("Admin user already exists, skipping:", existingAdmin.email);
         } else {
             const hashedPassword = await bcrypt.hash(adminPassword, 10);
 
